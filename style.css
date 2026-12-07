@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #123c30;
+  color: #fff7e6;
+  scrollbar-color: #b49a61 #123c30;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top, #28624b, transparent 65%);
+  container-type: inline-size;
+  overflow-x: clip;
+}
+
+header,
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.1;
+  margin: .6em 0;
+  color: #fff4d8;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+.eyebrow {
+  letter-spacing: .18em;
+  color: #f3cf83;
+  font-weight: 700;
+}
+
+.decor {
+  color: #f3cf83;
+  letter-spacing: .4em;
+}
+
+main {
+  width: 100%;
+  min-width: 0;
+}
+
+advent-container {
+  --advent-door-font: system-ui, sans-serif;
+  --advent-container-gap: clamp(1.5rem, 8vw, 5rem);
+
+  width: 100%;
+  min-width: 0;
+  padding-block: 2rem;
+  padding-inline: max(5vw, 1rem);
+  scroll-padding-inline: max(5vw, 1rem);
+  background: #0e3026;
+  border-block: 1px solid #32604e;
+  scrollbar-color: #b49a61 #0e3026;
+  scrollbar-width: thin;
+}
+
+[data-heading] {
+  color: #fff4d8;
+  text-align: center;
+}
+
+[data-today] {
+  font: inherit;
+  font-weight: 700;
+  border: 0;
+  border-radius: .6rem;
+  padding: .8rem 1rem;
+  background: #f3cf83;
+  color: #183c30;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #f3cf83;
+  outline-offset: 4px;
+}
+
+advent-door::part(contents) {
+  color: #203d32;
+}
+
+summary {
+  cursor: pointer;
+}
+
+footer {
+  color: #f3cf83;
+}
+
+footer a {
+  color: inherit;
+  text-underline-offset: .2em;
+}
+
+footer a:hover {
+  color: #fff4d8;
+}
+
+.video-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-block-start: 1rem;
+  padding: .65rem 1rem;
+  background: #123c30;
+  color: #fff4d8;
+  border-radius: .5rem;
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.video-link:hover {
+  background: #246847;
+}
+
+.video-link:focus-visible {
+  outline: 3px solid #b49a61;
+  outline-offset: 3px;
+}
+
+.video-platform {
+  font-size: .75rem;
+  font-weight: 400;
+  opacity: .8;
+}
+
+noscript {
+  display: block;
+  max-inline-size: min(40rem, 100% - 2rem);
+  margin: 1.5rem auto;
+  padding: 1rem;
+  background: #0e3026;
+  border: 1px solid #b49a61;
+  border-radius: .5rem;
+  color: #f3cf83;
+  text-align: center;
+  font-size: .9rem;
+  line-height: 1.5;
+}

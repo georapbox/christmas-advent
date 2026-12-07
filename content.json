@@ -1,0 +1,220 @@
+{
+  "doors": [
+    {
+      "day": 1,
+      "unlock": "2026-12-01T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🎄</p><h2>Η μαγεία αρχίζει!</h2><p>Ζωγράφισε το πιο όμορφο χριστουγεννιάτικο δέντρο που μπορείς. Τι θα έβαζες στην κορυφή του;</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=nuYj0lgfn5A&amp;t=331s\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Ω Έλατο <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🎄</span>"
+    },
+    {
+      "day": 2,
+      "unlock": "2026-12-02T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">⛄</p><h2>Ένα χιονισμένο αίνιγμα</h2><p>Έχω καρότο για μύτη, κασκόλ στον λαιμό και λιώνω όταν ζεσταθώ. Ποιος είμαι;</p><details><summary>Δες την απάντηση</summary><p>Ο χιονάνθρωπος!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=nuYj0lgfn5A&amp;t=621s\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Χιονούλης ο Χιονάνθρωπος <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">⛄</span>"
+    },
+    {
+      "day": 3,
+      "unlock": "2026-12-03T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">💌</p><h2>Γράμμα στον Άγιο Βασίλη</h2><p>Γράψε ή ζωγράφισε ένα γράμμα στον Άγιο Βασίλη. Βάλε μέσα και μια ευχή για κάποιον άλλον.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=KWLIGYCL2DY\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Η κοιλίτσα του Αϊ Βασίλη <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">💌</span>"
+    },
+    {
+      "day": 4,
+      "unlock": "2026-12-04T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🚢</p><h2>Το χριστουγεννιάτικο καραβάκι</h2><p>Στην Ελλάδα στολίζουμε παραδοσιακά και καραβάκια. Φτιάξε ένα χάρτινο καραβάκι και στόλισέ το με ζωγραφιστά φωτάκια.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=9rZSbzu63ew\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Φτιάξε ένα χάρτινο καραβάκι <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🚢</span>"
+    },
+    {
+      "day": 5,
+      "unlock": "2026-12-05T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🍪</p><h2>Μύρισε Χριστούγεννα</h2><p>Με έναν μεγάλο, φτιάξτε ή δοκιμάστε μελομακάρονα. Μπορείς να αναγνωρίσεις τη μυρωδιά της κανέλας;</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=Px-M9oOMeZY\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Συνταγή για μελομακάρονα <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🍪</span>"
+    },
+    {
+      "day": 6,
+      "unlock": "2026-12-06T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🦌</p><h2>Το μυστήριο του ταράνδου</h2><p>Έχει κέρατα, τραβάει το έλκηθρο και η μύτη του λάμπει κόκκινη. Πώς τον λένε;</p><details><summary>Δες την απάντηση</summary><p>Ρούντολφ!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=nuYj0lgfn5A&amp;t=149s\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Ρούντολφ το ελαφάκι <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🦌</span>"
+    },
+    {
+      "day": 7,
+      "unlock": "2026-12-07T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🎁</p><h2>Ένα δώρο χωρίς περιτύλιγμα</h2><p>Η σημερινή αποστολή είναι να κάνεις μια καλή πράξη χωρίς να σου το ζητήσει κανείς. Μια αγκαλιά, βοήθεια ή ένα χαμόγελο αρκεί!</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=OWnCBTZmyK4\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Ο παπουτσής και τα ξωτικά <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🎁</span>"
+    },
+    {
+      "day": 8,
+      "unlock": "2026-12-08T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">❄️</p><h2>Χάρτινες χιονονιφάδες</h2><p>Δίπλωσε ένα χαρτί και κόψε μικρά σχηματάκια με τη βοήθεια ενός μεγάλου. Ξεδίπλωσέ το και δες τη μοναδική σου χιονονιφάδα.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=5BSSsA7gd1w\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Φτιάξε μια χάρτινη χιονονιφάδα <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">❄️</span>"
+    },
+    {
+      "day": 9,
+      "unlock": "2026-12-09T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🔔</p><h2>Μάντεψε τον ήχο</h2><p>Κάνω ντιν-νταν, κρέμομαι στο δέντρο ή στο έλκηθρο. Τι είμαι;</p><details><summary>Δες την απάντηση</summary><p>Ένα κουδουνάκι!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=WGR2q4Kaz9o\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Τρίγωνα κάλαντα <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🔔</span>"
+    },
+    {
+      "day": 10,
+      "unlock": "2026-12-10T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🎶</p><h2>Χριστουγεννιάτικη συναυλία</h2><p>Διάλεξε ένα αγαπημένο χριστουγεννιάτικο τραγούδι και τραγούδησέ το μαζί με την οικογένειά σου.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=bVAqg0j6onw\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Φαλαλά <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🎶</span>"
+    },
+    {
+      "day": 11,
+      "unlock": "2026-12-11T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">⭐</p><h2>Το κυνήγι του αστεριού</h2><p>Βρες μέσα στο σπίτι πέντε αντικείμενα που είναι χρυσά, ασημένια ή λαμπερά. Ποιο σου θυμίζει περισσότερο αστέρι;</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=ASmaa3Ic5_U\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Σαν τη νύφη στολισμένο <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">⭐</span>"
+    },
+    {
+      "day": 12,
+      "unlock": "2026-12-12T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🧝</p><h2>Οι σκανταλιάρηδες καλικάντζαροι</h2><p>Σύμφωνα με την ελληνική παράδοση, οι καλικάντζαροι εμφανίζονται το Δωδεκαήμερο. Ζωγράφισε έναν αστείο καλικάντζαρο και δώσε του όνομα.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=1amZpRl0yiY\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Ο καλικάντζαρος που έγινε καλός <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🧝</span>"
+    },
+    {
+      "day": 13,
+      "unlock": "2026-12-13T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">☕</p><h2>Ζεστή σοκολάτα</h2><p>Φτιάξτε με έναν μεγάλο μια ζεστή σοκολάτα. Καθίστε μαζί και πείτε ο καθένας την αγαπημένη του χριστουγεννιάτικη ανάμνηση.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=bVAqg0j6onw&amp;t=143s\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Χριστουγεννιάτικη μουσική για την παρέα <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">☕</span>"
+    },
+    {
+      "day": 14,
+      "unlock": "2026-12-14T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🧩</p><h2>Το μυστικό των Χριστουγέννων</h2><p>Ένωσε τις συλλαβές: ΧΡΙ – ΣΤΟΥ – ΓΕΝ – ΝΑ. Ποια γιορτή σχηματίζουν;</p><details><summary>Δες την απάντηση</summary><p>Χριστούγεννα!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=AAvb9tCT_yw\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Χριστούγεννα ήρθαν πάλι <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🧩</span>"
+    },
+    {
+      "day": 15,
+      "unlock": "2026-12-15T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🖍️</p><h2>Μια κάρτα γεμάτη αγάπη</h2><p>Φτιάξε μια χριστουγεννιάτικη κάρτα για κάποιον που αγαπάς. Γράψε μέσα μια δική σου ευχή.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=AFY2GkMTf10\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Φτιάξε μια κάρτα με τον Ρούντολφ <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🖍️</span>"
+    },
+    {
+      "day": 16,
+      "unlock": "2026-12-16T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🎅</p><h2>Πότε έρχεται ο Άγιος Βασίλης;</h2><p>Στην ελληνική παράδοση, ο Άγιος Βασίλης φέρνει τα δώρα την Πρωτοχρονιά. Ποιο γλυκό κόβουμε εκείνη την ημέρα και κρύβει ένα φλουρί;</p><details><summary>Δες την απάντηση</summary><p>Τη βασιλόπιτα!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=8Bfi1m7eZrU\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Κάλαντα Πρωτοχρονιάς <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🎅</span>"
+    },
+    {
+      "day": 17,
+      "unlock": "2026-12-17T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🧦</p><h2>Το αίνιγμα της κάλτσας</h2><p>Με φοράς στο πόδι, αλλά τα Χριστούγεννα μπορεί να με κρεμάσεις για να γεμίσω εκπλήξεις. Τι είμαι;</p><details><summary>Δες την απάντηση</summary><p>Μια κάλτσα!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=ZBMGKv8tRd4\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Η μπουγάδα του Άη Βασίλη <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🧦</span>"
+    },
+    {
+      "day": 18,
+      "unlock": "2026-12-18T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">📖</p><h2>Ένα παραμύθι στο σκοτάδι</h2><p>Διαλέξτε ένα χριστουγεννιάτικο παραμύθι και διαβάστε το μαζί κοντά στα φωτάκια του δέντρου.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=exN9Cs6haEY\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Ο Καρυοθραύστης <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">📖</span>"
+    },
+    {
+      "day": 19,
+      "unlock": "2026-12-19T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🎨</p><h2>Το στολίδι της χρονιάς</h2><p>Φτιάξε ένα στολίδι από χαρτόνι ή χαρτί, γράψε πάνω το όνομά σου και το 2026 και κρέμασέ το στο δέντρο.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=5BSSsA7gd1w\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Μια χιονονιφάδα για το δέντρο <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🎨</span>"
+    },
+    {
+      "day": 20,
+      "unlock": "2026-12-20T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🤍</p><h2>Η αποστολή της προσφοράς</h2><p>Διάλεξε μαζί με έναν μεγάλο ένα παιχνίδι ή βιβλίο σε καλή κατάσταση που θα ήθελες να χαρίσεις σε κάποιο άλλο παιδί.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=UmZulvbllPU\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Το δέντρο που έδινε <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🤍</span>"
+    },
+    {
+      "day": 21,
+      "unlock": "2026-12-21T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🕯️</p><h2>Μια βόλτα στα φωτάκια</h2><p>Κάντε μια οικογενειακή βόλτα και μετρήστε πόσα στολισμένα δέντρα ή καραβάκια θα δείτε.</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=3FodU5JXqEY\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Χιόνια στο καμπαναριό <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🕯️</span>"
+    },
+    {
+      "day": 22,
+      "unlock": "2026-12-22T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🍬</p><h2>Κουραμπιές ή μελομακάρονο;</h2><p>Το ένα φοράει λευκή ζάχαρη σαν χιόνι, το άλλο έχει μέλι και συχνά καρύδια. Ποιο είναι ποιο;</p><details><summary>Δες την απάντηση</summary><p>Κουραμπιές και μελομακάρονο!</p></details><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=RtmfrRbiP74\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Συνταγή για κουραμπιέδες <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🍬</span>"
+    },
+    {
+      "day": 23,
+      "unlock": "2026-12-23T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🎵</p><h2>Να τα πούμε;</h2><p>Αύριο είναι η παραμονή! Κάντε πρόβα τα χριστουγεννιάτικα κάλαντα: «Καλήν εσπέραν άρχοντες…».</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=bHON9Wg9cK8\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Καλήν εσπέραν άρχοντες <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🎵</span>"
+    },
+    {
+      "day": 24,
+      "unlock": "2026-12-24T00:00",
+      "html": "<div lang=\"el\"><p style=\"font-size:2rem;margin:0\" aria-hidden=\"true\">🌟</p><h2>Παραμονή Χριστουγέννων!</h2><p>Πείτε τα κάλαντα, χαρίστε μια μεγάλη αγκαλιά και διαλέξτε τρία όμορφα πράγματα που ζήσατε αυτόν τον Δεκέμβριο. Καλά Χριστούγεννα, γεμάτα αγάπη και χαμόγελα!</p><a class=\"video-link\" href=\"https://www.youtube.com/watch?v=bVAqg0j6onw&amp;t=798s\" target=\"_blank\" rel=\"noopener noreferrer\"><span aria-hidden=\"true\">▶</span> Άγια νύχτα <span class=\"video-platform\">(YouTube)</span></a></div>",
+      "attributes": {
+        "confetti-colors": "#d6a64b #b83249 #39865d #ffffff"
+      },
+      "confetti": "<span aria-hidden=\"true\">🌟</span>"
+    }
+  ]
+}

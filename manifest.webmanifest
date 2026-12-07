@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Χριστουγεννιάτικο Ημερολόγιο",
+  "short_name": "Χριστουγεννιάτικο Ημερολόγιο",
+  "description": "24 μέρες χριστουγεννιάτικης μαγείας!",
+  "lang": "el",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#123c30",
+  "theme_color": "#123c30",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
