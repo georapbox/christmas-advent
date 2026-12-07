@@ -4,7 +4,7 @@ A Greek Christmas advent calendar with 24 festive surprises, riddles and activit
 
 ## Demo
 
-https://georapbox.github.io/greek-christmas-advent/
+https://georapbox.github.io/christmas-advent/
 
 ## Local development
 
